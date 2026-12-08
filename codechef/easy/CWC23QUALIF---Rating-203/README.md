@@ -63,7 +63,7 @@ The team has scored $\ge 12$ points. Hence it does qualify.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-08T10:46:15.034Z  
+**Submitted:** 2026-12-08T10:47:18.293Z  
 
 ```c_cpp
 #include <bits/stdc++.h>

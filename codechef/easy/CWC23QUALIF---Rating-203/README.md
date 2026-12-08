@@ -63,7 +63,7 @@ The team has scored $\ge 12$ points. Hence it does qualify.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-08T10:47:18.293Z  
+**Submitted:** 2026-12-08T10:48:58.307Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -72,7 +72,8 @@ using namespace std;
 int main() {
 	// your code goes here
     int n;
-    if(n>=12){
+    cin>>n;
+    if(n>12||n==12){
         cout<<"YES";
     }
     else{

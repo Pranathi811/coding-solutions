@@ -4,7 +4,8 @@ using namespace std;
 int main() {
 	// your code goes here
     int n;
-    if(n>=12){
+    cin>>n;
+    if(n>12||n==12){
         cout<<"YES";
     }
     else{

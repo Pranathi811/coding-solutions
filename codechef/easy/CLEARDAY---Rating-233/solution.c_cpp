@@ -1,0 +1,13 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int rainy;
+    int cloudy;
+    int clear;
+    cin>> rainy;
+    cin>>cloudy;
+    clear = 7-(rainy+cloudy);
+    cout<<clear;
+}

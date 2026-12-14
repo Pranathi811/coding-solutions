@@ -74,7 +74,7 @@ Chef was initially paying $10$ rupees. After Chefina moves in, he needs to pay $
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:53:44.575Z  
+**Submitted:** 2026-12-14T15:54:07.921Z  
 
 ```c_cpp
 #include <bits/stdc++.h>

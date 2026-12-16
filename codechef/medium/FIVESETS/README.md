@@ -62,7 +62,7 @@ One possibility is for the matches to have lasted $4$, $3$, $3$ and $4$ sets, a 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T15:15:51.607Z  
+**Submitted:** 2026-12-16T15:16:10.674Z  
 
 ```c_cpp
 #include <bits/stdc++.h>

@@ -3,5 +3,8 @@ using namespace std;
 
 int main() {
 	// your code goes here
-    
+    int k,l;
+    cin>>k>>l;
+    cout<<max(0,l-4*k);
+   
 }
